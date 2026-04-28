@@ -467,4 +467,4 @@ Do the following:
   
 ---  
   
-*Git and GitHub Practical Test | Prepared for Beginner and Fresher Level Students*
+*Git and GitHub Practical Test*
